@@ -3,7 +3,7 @@
 
 A prototype hydroponic water-level monitoring system developed to help small-scale urban farmers in Lusaka, Zambia monitor water availability and identify low water levels before the reservoir runs empty.
 
-The prototype uses an ESP32-based sensor system to monitor reservoir water levels and a Raspberry Pi touchscreen dashboard to display readings. It also provides visual and audible alerts when the water level becomes low.
+The prototype uses a WaziDev-based sensor system to monitor reservoir water levels and a Raspberry Pi touchscreen dashboard to display readings. It also provides visual and audible alerts when the water level becomes low.
 
 The system was developed as part of a university project exploring practical technology solutions for urban agriculture.
 
@@ -34,9 +34,10 @@ A water-level sensor provides readings to the microcontroller. The monitoring in
 ### Software
 - Python 
 - Arduino IDE
+- WaziDev library
 
 ### Hardware
-- ESP32 microcontroller
+- WaziDev microcontroller
 - Raspberry Pi
 - Raspberry Pi touchscreen display
 - Water-level sensor
@@ -53,6 +54,21 @@ A water-level sensor provides readings to the microcontroller. The monitoring in
 4. The Python dashboard displays the water-level readings on the touchscreen.
 5. When the water level drops below predefined thresholds, the system activates the LED and buzzer alerts.
 
+## How to Run
+
+### Wiring
+| Part | WaziDev pin |
+|---|---|
+| Water-level sensor signal | A0 |
+| Water-level sensor power | 7 |
+| Buzzer | A1 |
+| LED | A2 |
+
+### Steps
+1. Open `hydroponics.ino` in the Arduino IDE and upload it to the WaziDev.
+2. Connect the WaziDev to the Raspberry Pi with a USB cable.
+3. Install the serial library (`sudo apt install python3-serial`).
+4. Run `python3 dashboard.py`. Press Esc to exit.
 
 ## Testing
 
