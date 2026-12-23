@@ -53,6 +53,7 @@ A water-level sensor provides readings to the microcontroller. The monitoring in
 4. The Python dashboard displays the water-level readings on the touchscreen.
 5. When the water level drops below predefined thresholds, the system activates the LED and buzzer alerts.
 
+
 ## Testing
 
 The prototype was tested by changing the water level and observing how the monitoring system responded.
@@ -65,6 +66,20 @@ The tests covered:
 - Activation of the LED and buzzer alerts.
 
 The documented prototype tests reported successful results for these scenarios.
+
+## Prototype Demonstration
+
+### Low Water Level Alert
+
+The dashboard displays a warning when the reservoir reaches a critically low water level.
+
+![Low water level alert](images/water%20empty.jpeg)
+
+### Full Water Level
+
+The dashboard displays the detected water level and corresponding sensor reading.
+
+![Full water level](images/Water%20full.jpeg)
 
 ## Project Scope and Limitations
 
