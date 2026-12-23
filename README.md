@@ -1,11 +1,11 @@
-# hydroponic-monitor
-A smart hydroponic water-level monitoring system integrating an ESP32, Arduino-based sensor programming, a Raspberry Pi touchscreen and a Python dashboard for real-time water-level monitoring and alerts.
 
 # Hydroponic Water-Level Monitoring System
 
 A prototype hydroponic water-level monitoring system developed to help small-scale urban farmers in Lusaka, Zambia monitor water availability and identify low water levels before the reservoir runs empty.
 
-The project combines embedded programming and a Python-based monitoring interface, integrating an ESP32, Arduino code and a Raspberry Pi touchscreen display.
+The prototype uses an ESP32-based sensor system to monitor reservoir water levels and a Raspberry Pi touchscreen dashboard to display readings. It also provides visual and audible alerts when the water level becomes low.
+
+The system was developed as part of a university project exploring practical technology solutions for urban agriculture.
 
 ## Problem Statement
 
@@ -21,19 +21,21 @@ A water-level sensor provides readings to the microcontroller. The monitoring in
 
 ## System Features
 
-- Water-level monitoring using a sensor.
-- Detection of changes in the reservoir water level.
-- Display of water-level information through a Raspberry Pi touchscreen.
-- Low-water warnings when the configured threshold is reached.
-- LED and buzzer alerts to notify the user.
-- Python-based monitoring interface.
+## Features
 
+- Real-time water-level monitoring using a water-level sensor.
+- Sensor readings processed by the microcontroller.
+- Water-level readings displayed on a Raspberry Pi touchscreen dashboard.
+- Visual alerts using an LED when water levels become low.
+- Audible alerts using a buzzer.
+- Python-based dashboard for displaying sensor readings.
+- Different alert behaviour depending on the detected water level.
+  
 ## Technologies and Components
 
 ### Software
-- Python 3
+- Python 
 - Arduino IDE
-- C/C++ (Arduino programming)
 
 ### Hardware
 - ESP32 microcontroller
@@ -47,11 +49,18 @@ A water-level sensor provides readings to the microcontroller. The monitoring in
 
 ## How It Works
 
-1. The water-level sensor detects the amount of water in the reservoir.
+1. The water-level sensor measures the amount of water in the reservoir.
 2. The microcontroller processes the sensor readings.
-3. The monitoring application receives and displays the water-level information.
-4. When the water level reaches the configured low threshold, the system displays a warning.
-5. The LED and buzzer provide additional alerts to notify the user.
+3. The readings are sent through serial communication to the Raspberry Pi.
+4. The Python dashboard displays the water-level readings on the touchscreen.
+5. When the water level drops below predefined thresholds, the system activates the LED and buzzer alerts.
+
+## Limitations
+
+- The system monitors water levels but does not automatically refill the reservoir.
+- It does not monitor or regulate pH or nutrient concentration.
+- It does not provide automated control of the growing environment.
+- The prototype was developed for demonstration purposes and would require further testing and development before practical deployment.
 
 ## Testing
 
