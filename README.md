@@ -21,8 +21,6 @@ A water-level sensor provides readings to the microcontroller. The monitoring in
 
 ## System Features
 
-## Features
-
 - Real-time water-level monitoring using a water-level sensor.
 - Sensor readings processed by the microcontroller.
 - Water-level readings displayed on a Raspberry Pi touchscreen dashboard.
@@ -54,13 +52,6 @@ A water-level sensor provides readings to the microcontroller. The monitoring in
 3. The readings are sent through serial communication to the Raspberry Pi.
 4. The Python dashboard displays the water-level readings on the touchscreen.
 5. When the water level drops below predefined thresholds, the system activates the LED and buzzer alerts.
-
-## Limitations
-
-- The system monitors water levels but does not automatically refill the reservoir.
-- It does not monitor or regulate pH or nutrient concentration.
-- It does not provide automated control of the growing environment.
-- The prototype was developed for demonstration purposes and would require further testing and development before practical deployment.
 
 ## Testing
 
